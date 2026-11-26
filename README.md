@@ -7,7 +7,7 @@
 # 💫 About Me:
 🎓 **Engineering Student** at **École Nationale d'Ingénieurs de Tunis (ENIT)** specializing in **Software, Cloud & AI**.  
 💼 Experienced in **Full-Stack Development**, **DevSecOps**, **AI Agents**, and **Microservices Architectures**.  
-🚀 **Project Manager & Product Owner** at **ENIT Junior Enterprise** (Delivered 10+ projects, authored ENIT JE PMBook based on PMBOK® v8).  
+🚀 **Project Manager & Product Owner** at **ENIT Junior Enterprise** (Delivered 10+ projects).  
 💬 Ask me about **Next.js, NestJS, FastAPI, Docker, Microservices, DevSecOps, LangChain, and Agile Leadership**.  
 📫 **Reach me:** [mohamed.jerbi@etudiant-enit.utm.tn](mailto:mohamed.jerbi@etudiant-enit.utm.tn)  
 🌐 <b>LinkedIn:</b> <a href="https://linkedin.com/in/mohamed-jerbi-899a7b250" target="_blank" rel="noopener noreferrer">linkedin.com/in/mohamedjerbi</a> | <b>GitHub:</b> <a href="https://github.com/mohamedjerbi30" target="_blank" rel="noopener noreferrer">github.com/mohamedjerbi30</a>
